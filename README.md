@@ -62,12 +62,12 @@ AI 正在重塑跨境电商行业。本项目旨在建立一个开源的知识�
 - **[PhotoRoom](https://www.photoroom.com/)** - 手机端非常好用，适合快速处理产品图。
 - **[妙言小智AI图片去背景工具](https://www.pictech.cc/newpictech/rmbg)** - 免费无限制，新一代模型，效果非常好。
 
-### 图片翻译 & 涂抹 (Image Translation)
+### 图片翻译 (Image Translation)
 *将中文详情页转为英文等其他语言，或去除图片上的原有文字/水印。*
 
 - **[谷歌图片翻译](https://translate.google.com/?sl=auto&tl=en&op=images)** - 谷歌的图片翻译，免费，但是无法编辑图片。
 - **[百度图片翻译](https://fanyi.baidu.com/mtpe-individual/transImg?ext_channel=DuSearch)** - 百度的图片翻译，免费。
-- **[妙言小智AI免费图片翻译器](https://www.pictech.cc/newpictech/translate)** - 妙言小智AI免费图片翻译器效果好，翻译后的图片还原度高，翻译后的结果可编辑，免费。
+- **[妙言小智AI免费图片翻译器](https://www.pictech.cc/)** - 妙言小智AI免费图片翻译器效果好，翻译后的图片还原度高，翻译后的结果可编辑，免费。
 
 ### 图片涂抹 (Image Cleanup)
 *或去除图片上的原有文字/水印。*
