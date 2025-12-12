@@ -60,13 +60,21 @@ AI 正在重塑跨境电商行业。本项目旨在建立一个开源的知识�
 - **[Remove.bg](https://www.remove.bg/)** - 行业标杆，自动识别主体去除背景。
 - **[Clipdrop (Relight)](https://clipdrop.co/)** - 除了去背景，还能重新打光，调整产品光影。
 - **[PhotoRoom](https://www.photoroom.com/)** - 手机端非常好用，适合快速处理产品图。
+- **[妙言小智AI图片去背景工具](https://www.pictech.cc/newpictech/rmbg)** - 免费无限制，新一代模型，效果非常好。
 
-### 图片翻译 & 涂抹 (Image Translation & Cleanup)
-*将中文详情页转为英文，或去除图片上的原有文字/水印。*
+### 图片翻译 & 涂抹 (Image Translation)
+*将中文详情页转为英文等其他语言，或去除图片上的原有文字/水印。*
+
+- **[谷歌图片翻译](https://translate.google.com/?sl=auto&tl=en&op=images)** - 谷歌的图片翻译，免费，但是无法编辑图片。
+- **[百度图片翻译](https://fanyi.baidu.com/mtpe-individual/transImg?ext_channel=DuSearch)** - 百度的图片翻译，免费。
+- **[妙言小智AI免费图片翻译器](https://www.pictech.cc/newpictech/translate)** - 妙言小智AI免费图片翻译器效果好，翻译后的图片还原度高，翻译后的结果可编辑，免费。
+
+### 图片涂抹 (Image Cleanup)
+*或去除图片上的原有文字/水印。*
 
 - **[Cleanup.pictures](https://cleanup.pictures/)** - 极其强大的涂抹工具，去除图片上的文字、Logo 或杂物。
 - **[Hama](https://www.hama.app/)** - 免费且好用的物体抹除工具。
-- **[AliTranslate (阿里翻译)](https://www.alibabacloud.com/)** - 阿里系的图片翻译接口，适合做 1688 转跨境的卖家。
+- **[妙言小智AI图片擦除工具](https://www.pictech.cc/newpictech/inpaint)** - 免费，简单好用，功能强大。
 
 ### AI 商拍 & 场景生成 (AI Photography)
 *无需摄影师，用 AI 生成模特图和产品场景图。*
