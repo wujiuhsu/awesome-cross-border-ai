@@ -47,6 +47,7 @@ AI 正在重塑跨境电商行业。本项目旨在建立一个开源的知识�
 
 - **[Jasper](https://www.jasper.ai/)** - 专业的营销文案 AI，有专门的电商产品描述模板。
 - **[Copy.ai](https://www.copy.ai/)** - 快速生成社交媒体文案、产品介绍，适合独立站卖家。
+- **[Sofia](https://www.sofia-post.com/en)** - 在 WhatsApp 发送商品照片，生成社交媒体配文，审核后安排发布。
 - **[Perci](https://www.perci.ai/)** - 专门针对亚马逊 Listing 优化的 AI 写作工具。
 - **[Rytr](https://rytr.me/)** - 性价比高的文案辅助工具，支持多语言。
 
